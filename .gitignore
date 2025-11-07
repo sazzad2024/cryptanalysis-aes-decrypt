@@ -1,0 +1,20 @@
+# Decrypted output files (don't upload the solution)
+RunMe.exe
+*.exe
+
+# Other encrypted files (if any)
+LOCKED(1)
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
